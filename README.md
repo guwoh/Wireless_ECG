@@ -2,6 +2,8 @@
 
 Research prototype for wireless dual-channel ECG and synchronized motion acquisition using ESP32. Independent coursework project; not part of EDABK BioDevice.
 
+[Tiếng Việt](README.vi.md)
+
 **Status: V1.3 hardware baseline / native ESP-IDF IMU bench build.** Not a medical device; no human testing authorized by this prototype.
 
 ## Architecture (target)
@@ -62,6 +64,20 @@ See [bench firmware documentation](firmware/bno_tt_idf/README.md) for wiring, de
 - [Validation plan](documents/VALIDATION.md)
 - [Desktop UI design](documents/UI_DESIGN.md)
 - [Legacy V1 documentation](documents/LEGACY_V1_README.md)
+
+## Validation evidence
+
+The 30 November 2026 handoff recorded 19 passing host Python tests and a successful native ESP-IDF IMU bench build (211,760-byte application image). These are software/build results only. No flashed-board BNO085 validation, synchronized physiological measurement or electrical safety qualification has been established. The desktop Demo uses synthetic signals, not patient recordings. See the [validation plan](documents/VALIDATION.md) and [IMU bench guide](firmware/bno_tt_idf/README.md).
+
+## Next milestone — native acquisition bench
+
+- [ ] Verify the BNO085 on physical hardware without human connection.
+- [ ] Integrate native ESP-IDF ECG/IMU acquisition, timestamping and transport.
+- [ ] Validate sequence continuity, timestamp alignment, sample rates and packet loss using synthetic or isolated bench signals.
+- [ ] Demonstrate live plots and recording with a documented test setup.
+- [ ] Complete PCB and electrical safety review before considering human connection.
+
+A milestone is complete only with reproducible test steps, firmware revision and recorded bench results. No clinical claims or identifiable data are published.
 
 ## Safety and third-party code
 

@@ -2,9 +2,10 @@
 2026-11-30. Preferred replacement for the Arduino/PlatformIO bench in ../bno_tt; V1.3 ECG TX/RX remain unchanged. No Arduino or PlatformIO in this target.
 ## Build
 ```sh
-source /home/guwoh/esp/esp-idf/export.sh
-cd /home/guwoh/Documents/HUST/Do_an_2/Wireless_ECG/firmware/bno_tt_idf
-idf.py -DIDF_TARGET=esp32 build
+source /path/to/esp-idf/export.sh
+# From the repository root:
+cd firmware/bno_tt_idf
+idf.py -DIDF_TARGET=esp32 -DTT_SRC=/path/to/IMU-Library-by-TT/src build
 idf.py size
 ```
 Verified Xiaoxin ESP-IDF 5.3.5, GCC 13.2.0. Build PASS, app binary 0x33b30 = 211760 bytes, partition 1 MiB, 80% free; IRAM 60422/131072, DRAM 16828/180736 static. ELF includes sh2_open, sh2_service and ttimu::detail::InavCore::step. Outputs build/bno_tt_idf.bin, build/bno_tt_idf.elf, build/bootloader/bootloader.bin, build/partition_table/partition-table.bin and build/flash_args. Build default flash configuration 2MB; verify actual module before flashing. No flash performed.

@@ -6,7 +6,7 @@ Serial 460800: native,t_us,qw,qx,qy,qz; tt,gyro_us,acc_us,qw,qx,qy,qz,ax,ay,az,g
 Dependency TT local checkout commit a3918402215189e49382d531119337ddd3f8d0e3 (verify before building; symlink not immutable), GPL-3.0-or-later, INAV 9.0.1; preserve upstream notices/licenses and corresponding source if distributing. Adafruit BNO08x 1.2.5 candidate dependency; platformio.ini uses esp32dev, Arduino core via Espressif32 6.6.0. Neither dependency resolution nor MCU compilation verified.
 Run from this directory: pio run -e esp32dev (no upload until verified wiring). Host regression test from project root:
 ```sh
-TT=/home/guwoh/Documents/EDABK/BioDevice/repositories/IMU-Library-by-TT/src
+TT=/path/to/IMU-Library-by-TT/src
 g++ -std=c++11 -O2 -I "$TT" firmware/bno_tt/test_fusion.cpp "$TT"/ttimu/detail/InavCore.cpp "$TT"/ttimu/detail/InavMath.cpp "$TT"/ttimu/detail/InavStartup.cpp -o /tmp/do_an_2_bno_tt_test
 /tmp/do_an_2_bno_tt_test
 ```
