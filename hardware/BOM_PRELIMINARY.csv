@@ -1,0 +1,15 @@
+Ref,Qty,Part,Function,Status,Reference
+ECG1 ECG2,2,DFRobot SEN0213,ECG AFE,confirmed model; verify actual connectors,https://wiki.dfrobot.com/sen0213/
+MCU1,1,ESP32 DevKit classic assumed,ADC BLE processor,exact module and dimensions pending,https://docs.espressif.com/projects/esp-idf/en/stable/esp32/
+IMU1,1,MPU6050 module,6-axis IMU,provisional firmware baseline; availability pending,
+UFG1,1,BQ27441DRZR-G1A,Fuel gauge 1S 4.2V,selected design baseline; cell commissioning required,https://www.ti.com/product/BQ27441-G1
+RS1,1,10mOhm 1% Kelvin sense resistor,Measure battery current,verify rating and TI reference circuit,
+BAT1,1,Protected 1S LiPo 500mAh 4.2V,Battery,capacity size discharge current TBD,
+U2,1,MCP73831 4.2V variant,Charge IC,provisional; charge current and thermal review; no load while charging,https://www.microchip.com/en-us/product/MCP73831
+U3,1,TPS61023 or validated 5V boost module,5V rail,provisional; peak loads and ripple verify,https://www.ti.com/product/TPS61023
+SW1,1,Load switch with physical charge/run interlock,Disable acquisition while charging,design pending,
+JUSB,1,USB-C 5V sink connector,Charge input,CC termination and protection design pending,
+JBAT,1,Polarized battery connector,Battery input,match actual battery polarity,
+JECG,2,PH2.0-3P compatible,ECG module signal power,mechanical and pinout verification pending,
+TP,1 set,Test points,5V 3V3 BAT GND ECG1 ECG2 I2C,layout pending,
+ADCOPT,1,Optional ADC breakout header,External ADC fallback,part and bus pending,

@@ -1,0 +1,19 @@
+Ref,Qty,Part,Function,Status
+ECG1 ECG2,2,DFRobot SEN0213,ECG AFE,selected
+MCU1,1,ESP32 DevKit V1,Processor BLE ESP-NOW,selected exact variant pending
+ADC1,1,ADS131M02,24-bit simultaneous ADC,selected package and conditioning pending
+CLK1,1,8.192MHz oscillator,ADC clock,candidate verify
+IMU1,1,BNO085 module,9-axis IMU,selected exact module pending
+UFG1,1,BQ27441-G1A,Fuel gauge,selected reference circuit pending
+RS1,1,10mOhm Kelvin sense resistor,Battery current,verify TI reference
+BAT1,1,Protected 1S LiPo 1000mAh,Battery,selected exact cell pending
+U2,1,MCP73831 candidate,USB-C charger,verify current and thermal
+U3,1,3.3V buck-boost,Digital rail,part pending
+U4,1,5V boost,ECG analog rail,part pending
+U5,1,Low-noise 3.3V LDO,ADC AVDD,part pending
+SW1,1,Charge/run interlock,Power safety,design pending
+JUSB,1,USB-C sink,Charge input,footprint pending
+JBAT,1,Polarized connector,Battery,verify polarity
+JECG,2,3-pin connector,ECG power and signal,verify exact pin order
+AFE,2,Divider buffer RC network,ADC conditioning,values pending
+TP,1 set,Test points,Power SPI ECG,layout pending

@@ -1,0 +1,45 @@
+# Local references and third-party packaged applications
+/reff/
+# Build output and local SDK settings
+**/build/
+**/.pio/
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+**/CMakeFiles/
+*.bin
+*.elf
+*.map
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.zip
+# Python environments and cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+# Local credentials and IDE settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+# Recordings, participant data and screenshots
+/recordings/
+/data/
+/captures/
+/logs/
+/documents/reference_screenshots/
+*.csv
+!hardware/BOM_PRELIMINARY.csv
+!hardware/BOM_V1_3.csv
+*.xlsx
+*.edf
+*.log
